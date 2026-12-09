@@ -1,4 +1,5 @@
 # Tempocut Privacy Policy
+December 9, 2026
 
 Tempocut does not collect, store or share any personal data. Everything you make in the app stays on your device.
 
