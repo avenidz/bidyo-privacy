@@ -3,7 +3,7 @@ December 9, 2026
 
 Tempocut does not collect, store or share any personal data. Everything you make in the app stays on your device.
 
-Tempocut is a video editor for iOS and Android. It turns photos, videos and music on your phone into short reels. This policy explains what the app accesses on your device, why, and what happens to it. "We" and "us" mean the developer of Tempocut, [Developer name].
+Tempocut is a video editor for iOS and Android. It turns photos, videos and music on your phone into short reels. This policy explains what the app accesses on your device, why, and what happens to it. "We" and "us" mean the developer of Tempocut, J'marc Avenido.
 
 ## Information the app accesses
 Tempocut reads only the media you choose to edit, and only on your device.
