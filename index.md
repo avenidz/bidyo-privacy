@@ -24,7 +24,7 @@ The Android version of Bidyo uses Google Analytics for Firebase, a service from 
 
 ## Crash reports (Android)                                                                   
 The Android version of Bidyo uses Firebase Crashlytics, a service from Google, to find and fix problems when the app crashes or stops working.       
-• What is collected: when a crash or serious error happens, a report with technical details such as the error and where in the app's code it happened, the time, device model, operating system version, app version,
+• What is collected: when a crash or serious error happens, a report with technical details such as the error and where in the app's code it happened, the time, device model, operating system version, app version, whether the app was in the foreground, available memory and storage, and a Crashlytics installation identifier.
 • What is not collected: your photos, videos, music, drafts, text you type in the app, or your name or contact details.
 • How it is used: only to diagnose and fix bugs.
 • Who processes it: Google, under the Google Privacy Policy and the Firebase privacy information.
