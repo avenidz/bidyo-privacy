@@ -1,4 +1,3 @@
-# Bidyo Privacy Policy
 Last updated: December 11, 2026
 
 Bidyo keeps everything you make on your device. The Android version uses Google Analytics for Firebase to collect usage statistics, and Firebase Crashlytics to collect crash reports, both to help us improve the app. We do not collect your name, photos, videos, music or drafts, and we never sell your data.
